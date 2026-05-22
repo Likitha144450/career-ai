@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerAI | Welcome</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="navbar-container"></div>
+    
+    <div class="container flex items-center justify-between mt-4">
+        <div style="max-width: 600px;">
+            <h1 style="font-size: 3rem; margin-bottom: 2rem;">Unlock Your Career Potential with <span style="color: var(--primary)">LLaMA AI</span></h1>
+            <p style="font-size: 1.2rem; color: var(--text-muted); margin-bottom: 2rem;">
+                Get personalized job recommendations, build a beautiful profile, and chat with an advanced local AI to plan your perfect career path.
+            </p>
+            <div class="flex gap-4">
+                <a href="login.html?mode=register" class="btn" style="font-size: 1.1rem">Get Started For Free</a>
+                <a href="login.html" class="btn btn-secondary" style="font-size: 1.1rem">Sign In</a>
+            </div>
+        </div>
+        
+        <div class="card" style="width: 400px; padding: 2.5rem; background: linear-gradient(145deg, var(--bg-card), #141e30);">
+            <div class="flex gap-2 items-center mb-4">
+               <span style="font-size: 2rem;">🤖</span>
+               <h3 style="color: var(--primary)">AI Career Advice</h3>
+            </div>
+            <p class="text-muted mb-4">"I have 3 years of Python experience, what roles should I apply for?"</p>
+            <div class="msg-ai message mb-2" style="font-size: 0.9rem;">Based on your Python exp, consider Backend Dev or Data Engineering. Let me suggest some skills...</div>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+    <script>
+        if(Auth.isAuthenticated()) {
+            window.location.href = 'dashboard.html';
+        }
+    </script>
+</body>
+</html>

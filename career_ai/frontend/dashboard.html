@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CareerAI | Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="navbar-container"></div>
+    
+    <div class="container">
+        <div class="flex justify-between items-center mb-4">
+            <div>
+                <h1 id="user-greeting">Welcome!</h1>
+                <p class="text-muted">Here is your career overview.</p>
+            </div>
+            <a href="chatbot.html" class="btn">Chat with AI</a>
+        </div>
+        
+        <div class="grid grid-cols-2">
+            <!-- Profile Summary -->
+            <div class="card">
+                <div class="flex justify-between items-center mb-4">
+                    <h3>Your Profile</h3>
+                    <a href="profile.html" class="badge">Edit Profile</a>
+                </div>
+                <div id="profile-content">
+                    <p class="text-muted text-center py-4">Loading profile data...</p>
+                </div>
+            </div>
+            
+            <!-- Quick Recommendations -->
+            <div class="card">
+                <div class="flex justify-between items-center mb-4">
+                    <h3>Job Matches</h3>
+                    <a href="jobs.html" class="badge">View All</a>
+                </div>
+                <div id="jobs-content">
+                    <p class="text-muted text-center py-4">Checking for job matches...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            if (!Auth.isAuthenticated()) {
+                window.location.href = 'login.html';
+                return;
+            }
+            
+            const user = Auth.getSession();
+            document.getElementById('user-greeting').textContent = `Welcome, ${user.name}!`;
+            
+            try {
+                // Fetch full profile info
+                const { profile } = await apiFetch(`/profile/${user._id}`);
+                
+                let skillsHtml = profile.skills && profile.skills.length > 0 
+                    ? profile.skills.map(s => `<span class="badge">${s}</span>`).join(' ')
+                    : '<p class="text-muted">No skills added yet.</p>';
+                    
+                document.getElementById('profile-content').innerHTML = `
+                    <div class="mb-4">
+                        <strong class="text-muted" style="display:block; margin-bottom: 0.5rem">Skills:</strong>
+                        <div class="flex gap-2" style="flex-wrap: wrap">${skillsHtml}</div>
+                    </div>
+                    <div>
+                        <strong class="text-muted" style="display:block; margin-bottom: 0.5rem">AI Resume Summary:</strong>
+                        <p style="font-size: 0.95rem; font-style: italic; border-left: 3px solid var(--primary); padding-left: 1rem;">
+                            ${profile.resume_summary || 'Update your profile and skills to get an AI-generated summary.'}
+                        </p>
+                    </div>
+                `;
+                
+                // If they have skills, get job matches
+                if (profile.skills && profile.skills.length > 0) {
+                    const { matches } = await apiFetch('/jobs/match', {
+                        method: 'POST',
+                        body: JSON.stringify({ skills: profile.skills })
+                    });
+                    
+                    if (matches.length > 0) {
+                        const jobsHtml = matches.slice(0, 3).map(job => `
+                            <div class="mb-4 pb-4" style="border-bottom: 1px solid var(--border)">
+                                <h4 style="color:white">${job.title}</h4>
+                                <p class="text-muted" style="font-size: 0.85rem; margin-bottom: 0.5rem">${job.company} • ${job.location}</p>
+                                <span class="badge" style="background: rgba(16, 185, 129, 0.2); color: var(--secondary)">
+                                    ${job.match_score} Matching Skills
+                                </span>
+                            </div>
+                        `).join('');
+                        document.getElementById('jobs-content').innerHTML = jobsHtml;
+                    } else {
+                        document.getElementById('jobs-content').innerHTML = '<p class="text-muted text-center">No exact matches yet based on your skills.</p>';
+                    }
+                } else {
+                     document.getElementById('jobs-content').innerHTML = `
+                        <div class="text-center mt-4">
+                            <p class="text-muted mb-4">Add your skills to see recommended jobs.</p>
+                            <a href="profile.html" class="btn btn-secondary">Update Profile</a>
+                        </div>
+                    `;
+                }
+                
+            } catch (err) {
+                console.error("Dashboard error:", err);
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+com.careerai.app.test.app-lifecycle-runtime-2.7.0-0 C:\Users\MANISH\.gradle\caches\transforms-3\138acb93126ee736459e7957f794e8f3\transformed\lifecycle-runtime-2.7.0\res
+com.careerai.app.test.app-ui-test-junit4-release-1 C:\Users\MANISH\.gradle\caches\transforms-3\13c734d2c0bb225c5b9ce1d09f2d817f\transformed\ui-test-junit4-release\res
+com.careerai.app.test.app-profileinstaller-1.3.0-2 C:\Users\MANISH\.gradle\caches\transforms-3\14d896cfac7b6412fc290372958088ad\transformed\profileinstaller-1.3.0\res
+com.careerai.app.test.app-lifecycle-livedata-core-2.7.0-3 C:\Users\MANISH\.gradle\caches\transforms-3\27f11e25461562d9370429600fa23bcd\transformed\lifecycle-livedata-core-2.7.0\res
+com.careerai.app.test.app-savedstate-1.2.1-4 C:\Users\MANISH\.gradle\caches\transforms-3\2ba65547a4ad9d38b82b2940534ab1b9\transformed\savedstate-1.2.1\res
+com.careerai.app.test.app-runtime-saveable-release-5 C:\Users\MANISH\.gradle\caches\transforms-3\337e138ade51269c75bd92afb52d3fb2\transformed\runtime-saveable-release\res
+com.careerai.app.test.app-lifecycle-runtime-ktx-2.7.0-6 C:\Users\MANISH\.gradle\caches\transforms-3\4f5dfcaee41a49235cca1def0ef3255a\transformed\lifecycle-runtime-ktx-2.7.0\res
+com.careerai.app.test.app-activity-compose-1.8.2-7 C:\Users\MANISH\.gradle\caches\transforms-3\516d8afbcd0b3b6592509134568e470f\transformed\activity-compose-1.8.2\res
+com.careerai.app.test.app-runtime-release-8 C:\Users\MANISH\.gradle\caches\transforms-3\52247e5363b54ed4782a738d93d6d9e3\transformed\runtime-release\res
+com.careerai.app.test.app-activity-ktx-1.8.2-9 C:\Users\MANISH\.gradle\caches\transforms-3\542930fec81248fa1dd5956b801f92d6\transformed\activity-ktx-1.8.2\res
+com.careerai.app.test.app-core-1.12.0-10 C:\Users\MANISH\.gradle\caches\transforms-3\5a4051fd9dfe051d11022c8f0c8dc33f\transformed\core-1.12.0\res
+com.careerai.app.test.app-annotation-experimental-1.3.1-11 C:\Users\MANISH\.gradle\caches\transforms-3\5d075e3fee6357e291b302e6374bada7\transformed\annotation-experimental-1.3.1\res
+com.careerai.app.test.app-startup-runtime-1.1.1-12 C:\Users\MANISH\.gradle\caches\transforms-3\5d29e6446a1742139f227e3f45b2addd\transformed\startup-runtime-1.1.1\res
+com.careerai.app.test.app-ui-geometry-release-13 C:\Users\MANISH\.gradle\caches\transforms-3\64ad714d191e67f518ca517993f4abc0\transformed\ui-geometry-release\res
+com.careerai.app.test.app-core-ktx-1.12.0-14 C:\Users\MANISH\.gradle\caches\transforms-3\6594395f23fb342ba721b9785a413321\transformed\core-ktx-1.12.0\res
+com.careerai.app.test.app-lifecycle-viewmodel-2.7.0-15 C:\Users\MANISH\.gradle\caches\transforms-3\767a18f6f08b7b9e39c1c611fefe4d97\transformed\lifecycle-viewmodel-2.7.0\res
+com.careerai.app.test.app-lifecycle-viewmodel-ktx-2.7.0-16 C:\Users\MANISH\.gradle\caches\transforms-3\978f373172221c6a5fcda5b073a7d0a9\transformed\lifecycle-viewmodel-ktx-2.7.0\res
+com.careerai.app.test.app-savedstate-ktx-1.2.1-17 C:\Users\MANISH\.gradle\caches\transforms-3\97b37a5edbdd3a13dfb5ae4cdc8b20f0\transformed\savedstate-ktx-1.2.1\res
+com.careerai.app.test.app-ui-unit-release-18 C:\Users\MANISH\.gradle\caches\transforms-3\a488babfd3a1beff328aeb90310fecbc\transformed\ui-unit-release\res
+com.careerai.app.test.app-activity-1.8.2-19 C:\Users\MANISH\.gradle\caches\transforms-3\a9f37941a409f5bd865661753b298865\transformed\activity-1.8.2\res
+com.careerai.app.test.app-core-runtime-2.2.0-20 C:\Users\MANISH\.gradle\caches\transforms-3\bc955d65e65ddf66da1c8ca1579e9611\transformed\core-runtime-2.2.0\res
+com.careerai.app.test.app-lifecycle-process-2.7.0-21 C:\Users\MANISH\.gradle\caches\transforms-3\c907f26cf5ef63e733fadfb4605f17bb\transformed\lifecycle-process-2.7.0\res
+com.careerai.app.test.app-customview-poolingcontainer-1.0.0-22 C:\Users\MANISH\.gradle\caches\transforms-3\cebc94e29ed36f3cd0211fac490fd94f\transformed\customview-poolingcontainer-1.0.0\res
+com.careerai.app.test.app-ui-util-release-23 C:\Users\MANISH\.gradle\caches\transforms-3\d3911622a3a49082a196880c4dc338e4\transformed\ui-util-release\res
+com.careerai.app.test.app-ui-text-release-24 C:\Users\MANISH\.gradle\caches\transforms-3\db8ddca9f97f49fb302f7897123582f7\transformed\ui-text-release\res
+com.careerai.app.test.app-emoji2-1.3.0-25 C:\Users\MANISH\.gradle\caches\transforms-3\dc3d5039518453e96a7360d16973222e\transformed\emoji2-1.3.0\res
+com.careerai.app.test.app-ui-release-26 C:\Users\MANISH\.gradle\caches\transforms-3\dcdbddbf7f00600d3fd2755b9deacfcc\transformed\ui-release\res
+com.careerai.app.test.app-lifecycle-viewmodel-savedstate-2.7.0-27 C:\Users\MANISH\.gradle\caches\transforms-3\e611d014f8d255a6ca9d6c518c0e5e1b\transformed\lifecycle-viewmodel-savedstate-2.7.0\res
+com.careerai.app.test.app-core-1.5.0-28 C:\Users\MANISH\.gradle\caches\transforms-3\e801674483e4cbd416a2ae78cd999092\transformed\core-1.5.0\res
+com.careerai.app.test.app-ui-test-release-29 C:\Users\MANISH\.gradle\caches\transforms-3\fbd550caa3941dc90a104fb1ac132a8a\transformed\ui-test-release\res
+com.careerai.app.test.app-ui-graphics-release-30 C:\Users\MANISH\.gradle\caches\transforms-3\fee36a933aa45eb80d79dcc1c636ecd7\transformed\ui-graphics-release\res
+com.careerai.app.test.app-androidTest-31 D:\AI project\career_ai\android\app\build\generated\res\resValues\androidTest\debug
+com.careerai.app.test.app-mergeDebugAndroidTestResources-32 D:\AI project\career_ai\android\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.careerai.app.test.app-mergeDebugAndroidTestResources-33 D:\AI project\career_ai\android\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.careerai.app.test.app-merged_res-34 D:\AI project\career_ai\android\app\build\intermediates\merged_res\debugAndroidTest

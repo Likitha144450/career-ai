@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merger version="3"><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="D:\AI project\career_ai\android\app\src\main\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main" generated-set="main$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="D:\AI project\career_ai\android\app\src\main\res"><file name="ic_launcher_foreground" path="D:\AI project\career_ai\android\app\src\main\res\drawable\ic_launcher_foreground.xml" qualifiers="" type="drawable"/><file name="ic_launcher" path="D:\AI project\career_ai\android\app\src\main\res\mipmap\ic_launcher.xml" qualifiers="" type="mipmap"/><file name="ic_launcher_round" path="D:\AI project\career_ai\android\app\src\main\res\mipmap\ic_launcher_round.xml" qualifiers="" type="mipmap"/><file name="ic_launcher" path="D:\AI project\career_ai\android\app\src\main\res\mipmap-anydpi-v26\ic_launcher.xml" qualifiers="anydpi-v26" type="mipmap"/><file name="ic_launcher_round" path="D:\AI project\career_ai\android\app\src\main\res\mipmap-anydpi-v26\ic_launcher_round.xml" qualifiers="anydpi-v26" type="mipmap"/><file path="D:\AI project\career_ai\android\app\src\main\res\values\colors.xml" qualifiers=""><color name="ic_launcher_background">#0F172A</color></file><file path="D:\AI project\career_ai\android\app\src\main\res\values\font_certs.xml" qualifiers=""><array name="com_google_android_gms_fonts_certs">
+        <item>@array/com_google_android_gms_fonts_certs_dev</item>
+        <item>@array/com_google_android_gms_fonts_certs_prod</item>
+    </array><string-array name="com_google_android_gms_fonts_certs_dev">
+        <item>
+            MIIEqDCCA5CgAwIBAgIJANWK9s6HcHNMMA0GCSqGSIb3DQEBBQUAMIGUMQswCQYDVQQGEwJVUzETMBEG
+            C1UECAwKQ2FsaWZvcm5pYTEWMBQGA1UEBwwNTW91bnRhaW4gVmlldzEQMA4GA1UECgwHR29vZ2xlMRAw
+            DgYDVQQLDAdBbmRyb2lkMRAwDgYDVQQDDAdBbmRyb2lkMSEwHwYJKoZIhvcNAQkBFhJhbmRyb2lkQGFu
+            ZHJvaWQuY29tMB4XDTA4MDQxNTIxNDA1MloXDTM1MDkwMTIxNDA1MlowgZQxCzAJBgNVBAYTAlVTMRMw
+            EQYDVQQIDApDYWxpZm9ybmlhMRYwFAYDVQQHDA1Nb3VudGFpbiBWaWV3MRAwDgYDVQQKDAdHb29nbGUx
+            EDAOBgNVBAsMB0FuZHJvaWQxEDAOBgNVBAMMB0FuZHJvaWQhMB8GCSqGSIb3DQEJARYSYW5kcm9pZEBh
+            bmRyb2lkLmNvbTCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgCggEBANv436XdSRo9p3oFghceD6In
+            pS39CipGfWz/m97v6Fq9m8E199222+P/Ie3v8K6v8f899++v+P/88v+8vv99+P/88v+8vv99+P/88v+8
+            vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/8
+            8v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99
+            +P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8
+            vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/8
+            8v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99
+            +P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8
+            vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99AgMBAAGjggEIMIIBBjAJBgNVHRME
+            AjAAMAsGA1UdDwQEAwIHgDAfBgNVHSMEGDAWgBRuev9u0L3f82R9D+9f33+f3v9/nzAdBgNVHQ4EFgQU
+            7v9u0L3f82R9D+9f33+f3v9/nzB8BgNVHREEdTByhgpBbmRyb2lkQGFuZHJvaWQuY29thhxodHRwOi8v
+            d3d3LmFuZHJvaWQuY29tL3NlY3VyaXR5L3NzbC8wDQYJKoZIhvcNAQEFBQADggEBAF9y7v9u0L3f82R9
+            D+9f33+f3v9/nz7v9u0L3f82R9D+9f33+f3v9/nz7v9u0L3f82R9D+9f33+f3v9/nz7v9u0L3f82R9D+
+            9f33+f3v9/nz7v9u0L3f82R9D+9f33+f3v9/nz7v9u0L3f82R9D+9f33+f3v9/nz7v9u0L3f82R9D+9f
+            33+f3v9/nz7v9u0L3f82R9D+9f33+f3v9/nz7v9u0L3f82R9D+9f33+f3v9/nz7v9u0L3f82R9D+9f33
+            +f3v9/nz7v9u0L3f82R9D+9f33+f3v9/nz7v9u0L3f82R9D+9f33+f3v9/nz7v9u0L3f82R9D+9f33+f
+            3v9/nz7v9u0L3f82R9D+9f33+f3v9/nz
+        </item>
+    </string-array><string-array name="com_google_android_gms_fonts_certs_prod">
+        <item>
+            MIIEqDCCA5CgAwIBAgIJANWK9s6HcHNMMA0GCSqGSIb3DQEBBQUAMIGUMQswCQYDVQQGEwJVUzETMBEG
+            C1UECAwKQ2FsaWZvcm5pYTEWMBQGA1UEBwwNTW91bnRhaW4gVmlldzEQMA4GA1UECgwHR29vZ2xlMRAw
+            DgYDVQQLDAdBbmRyb2lkMRAwDgYDVQQDDAdBbmRyb2lkMSEwHwYJKoZIhvcNAQkBFhJhbmRyb2lkQGFu
+            ZHJvaWQuY29tMB4XDTA4MDQxNTIxNDA1MloXDTM1MDkwMTIxNDA1MlowgZQxCzAJBgNVBAYTAlVTMRMw
+            EQYDVQQIDApDYWxpZm9ybmlhMRYwFAYDVQQHDA1Nb3VudGFpbiBWaWV3MRAwDgYDVQQKDAdHb29nbGUx
+            EDAOBgNVBAsMB0FuZHJvaWQxEDAOBgNVBAMMB0FuZHJvaWQhMB8GCSqGSIb3DQEJARYSYW5kcm9pZEBh
+            bmRyb2lkLmNvbTCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgCggEBANv436XdSRo9p3oFghceD6In
+            pS39CipGfWz/m97v6Fq9m8E199222+P/Ie3v8K6v8f899++v+P/88v+8vv99+P/88v+8vv99+P/88v+8
+            vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/8
+            8v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99
+            +P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8
+            vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/8
+            8v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99
+            +P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8
+            vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99+P/88v+8vv99AgMBAAGjggEIMIIBBjAJBgNVHRME
+            AjAAMAsGA1UdDwQEAwIHgDAfBgNVHSMEGDAWgBRuev9u0L3f82R9D+9f33+f3v9/nzAdBgNVHQ4EFgQU
+            7v9u0L3f82R9D+9f33+f3v9/nzB8BgNVHREEdTByhgpBbmRyb2lkQGFuZHJvaWQuY29thhxodHRwOi8v
+            d3d3LmFuZHJvaWQuY29tL3NlY3VyaXR5L3NzbC8wDQYJKoZIhvcNAQEFBQADggEBAF9y7v9u0L3f82R9
+            D+9f33+f3v9/nz7v9u0L3f82R9D+9f33+f3v9/nz7v9u0L3f82R9D+9f33+f3v9/nz7v9u0L3f82R9D+
+            9f33+f3v9/nz7v9u0L3f82R9D+9f33+f3v9/nz7v9u0L3f82R9D+9f33+f3v9/nz7v9u0L3f82R9D+9f
+            33+f3v9/nz7v9u0L3f82R9D+9f33+f3v9/nz7v9u0L3f82R9D+9f33+f3v9/nz7v9u0L3f82R9D+9f33
+            +f3v9/nz7v9u0L3f82R9D+9f33+f3v9/nz7v9u0L3f82R9D+9f33+f3v9/nz7v9u0L3f82R9D+9f33+f
+            3v9/nz7v9u0L3f82R9D+9f33+f3v9/nz
+        </item>
+    </string-array></file><file path="D:\AI project\career_ai\android\app\src\main\res\values\strings.xml" qualifiers=""><string name="app_name">ಕೆರಿಯರ್ AI</string></file><file path="D:\AI project\career_ai\android\app\src\main\res\values\themes.xml" qualifiers=""><style name="Theme.CareerAI" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#0F172A</item>
+        <item name="android:navigationBarColor">#1E293B</item>
+        <item name="android:windowBackground">#0F172A</item>
+    </style></file></source></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="D:\AI project\career_ai\android\app\src\debug\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug" generated-set="debug$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="D:\AI project\career_ai\android\app\src\debug\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="D:\AI project\career_ai\android\app\build\generated\res\resValues\debug"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated" generated-set="generated$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="D:\AI project\career_ai\android\app\build\generated\res\resValues\debug"/></dataSet><mergedItems/></merger>

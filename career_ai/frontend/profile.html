@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CareerAI | Edit Profile</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .skill-tag {
+            background-color: var(--primary);
+            color: white;
+            padding: 0.25rem 0.5rem;
+            border-radius: 4px;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.9rem;
+        }
+        .skill-tag button {
+            background: none;
+            border: none;
+            color: white;
+            cursor: pointer;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div id="navbar-container"></div>
+    
+    <div class="container flex justify-center mt-4">
+        <div class="card" style="width: 100%; max-width: 600px;">
+            <div class="flex justify-between items-center mb-4">
+                <h2>Edit Profile</h2>
+                <a href="dashboard.html" class="btn btn-secondary">Back</a>
+            </div>
+            
+            <div id="status-msg" class="hidden mb-4" style="padding: 1rem; border-radius: 8px;"></div>
+            
+            <form id="profile-form">
+                <div class="form-group">
+                    <label class="form-label">Years of Experience</label>
+                    <input type="number" id="experience" class="form-input" min="0" max="50" placeholder="e.g. 3">
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Education / Degree</label>
+                    <input type="text" id="education" class="form-input" placeholder="e.g. B.Tech Computer Science">
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Your Skills</label>
+                    <div class="flex gap-2 mb-2">
+                        <input type="text" id="new-skill" class="form-input" placeholder="e.g. Python, React" style="flex-grow: 1;">
+                        <button type="button" id="add-skill-btn" class="btn btn-secondary">Add</button>
+                    </div>
+                    <div id="skills-container" class="flex gap-2" style="flex-wrap: wrap; margin-top: 1rem;">
+                        <!-- Skills will appear here -->
+                    </div>
+                </div>
+                
+                <hr style="border-color: var(--border); margin: 2rem 0;">
+                
+                <div class="flex justify-between items-center">
+                    <p class="text-muted" style="font-size: 0.85rem">
+                        *Updating your profile will cause LLaMA to automatically generate a new resume summary for you.
+                    </p>
+                    <button type="submit" id="save-btn" class="btn">Save & Generate Summary</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            if (!Auth.isAuthenticated()) {
+                window.location.href = 'login.html';
+                return;
+            }
+            
+            const user = Auth.getSession();
+            let currentSkills = [];
+            
+            const renderSkills = () => {
+                const container = document.getElementById('skills-container');
+                container.innerHTML = currentSkills.map((skill, index) => `
+                    <div class="skill-tag">
+                        ${skill}
+                        <button type="button" onclick="removeSkill(${index})">×</button>
+                    </div>
+                `).join('');
+            };
+            
+            window.removeSkill = (index) => {
+                currentSkills.splice(index, 1);
+                renderSkills();
+            };
+            
+            document.getElementById('add-skill-btn').addEventListener('click', () => {
+                const input = document.getElementById('new-skill');
+                const val = input.value.trim();
+                if (val && !currentSkills.includes(val)) {
+                    currentSkills.push(val);
+                    input.value = '';
+                    renderSkills();
+                }
+            });
+            
+            // Load existing profile
+            try {
+                const { profile } = await apiFetch(`/profile/${user._id}`);
+                if (profile) {
+                    document.getElementById('experience').value = profile.experience_years || 0;
+                    document.getElementById('education').value = profile.education || '';
+                    if (profile.skills) {
+                        currentSkills = profile.skills;
+                        renderSkills();
+                    }
+                }
+            } catch (err) {
+                console.error("Failed to load profile", err);
+            }
+            
+            // Save Profile
+            document.getElementById('profile-form').addEventListener('submit', async (e) => {
+                e.preventDefault();
+                const btn = document.getElementById('save-btn');
+                const status = document.getElementById('status-msg');
+                
+                btn.disabled = true;
+                btn.textContent = 'Generating... (AI is thinking)';
+                status.classList.add('hidden');
+                
+                const payload = {
+                    experience_years: parseInt(document.getElementById('experience').value) || 0,
+                    education: document.getElementById('education').value,
+                    skills: currentSkills
+                };
+                
+                try {
+                    const result = await apiFetch(`/profile/${user._id}`, {
+                        method: 'PUT',
+                        body: JSON.stringify(payload)
+                    });
+                    
+                    status.textContent = 'Profile updated successfully! Check your dashboard for your new AI summary.';
+                    status.style.color = 'var(--secondary)';
+                    status.style.backgroundColor = 'rgba(16, 185, 129, 0.1)';
+                    status.classList.remove('hidden');
+                    
+                } catch (err) {
+                    status.textContent = err.message || 'Failed to update profile';
+                    status.style.color = 'var(--danger)';
+                    status.style.backgroundColor = 'rgba(239, 68, 68, 0.1)';
+                    status.classList.remove('hidden');
+                } finally {
+                    btn.disabled = false;
+                    btn.textContent = 'Save & Generate Summary';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
